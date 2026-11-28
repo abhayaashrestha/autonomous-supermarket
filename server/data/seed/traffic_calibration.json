@@ -1,0 +1,75 @@
+{
+  "source": "City of Melbourne Pedestrian Counting System, Swa31 (location_id 41), 2025-01-01 to 2025-12-31 (365 days), capture rate 1.5%",
+  "file": "pedestrian-counting-system-monthly-counts-per-hour.csv (City of Melbourne export, sensor Swa31)",
+  "sensor": [
+    "Swa31 (location_id 41)"
+  ],
+  "period": {
+    "from": "2025-01-01",
+    "to": "2025-12-31",
+    "completeDays": 365
+  },
+  "tradingHours": {
+    "open": 7,
+    "close": 23
+  },
+  "avgPedestriansPerTradingDay": {
+    "Mon": 32027,
+    "Tue": 34543,
+    "Wed": 36401,
+    "Thu": 38113,
+    "Fri": 41214,
+    "Sat": 40087,
+    "Sun": 31090
+  },
+  "dayOfWeekFactors": {
+    "Mon": 0.88,
+    "Tue": 0.95,
+    "Wed": 1,
+    "Thu": 1.05,
+    "Fri": 1.13,
+    "Sat": 1.1,
+    "Sun": 0.85
+  },
+  "hourlyProfile": {
+    "weekday": {
+      "7": 0.026,
+      "8": 0.053,
+      "9": 0.051,
+      "10": 0.053,
+      "11": 0.063,
+      "12": 0.079,
+      "13": 0.081,
+      "14": 0.078,
+      "15": 0.078,
+      "16": 0.085,
+      "17": 0.098,
+      "18": 0.075,
+      "19": 0.055,
+      "20": 0.046,
+      "21": 0.044,
+      "22": 0.035
+    },
+    "weekend": {
+      "7": 0.009,
+      "8": 0.018,
+      "9": 0.034,
+      "10": 0.053,
+      "11": 0.073,
+      "12": 0.088,
+      "13": 0.095,
+      "14": 0.093,
+      "15": 0.09,
+      "16": 0.089,
+      "17": 0.081,
+      "18": 0.073,
+      "19": 0.062,
+      "20": 0.051,
+      "21": 0.048,
+      "22": 0.043
+    }
+  },
+  "captureRateUsed": 0.015,
+  "suggestedBaseDailyCustomers": 547,
+  "generatedAt": "2026-10-13T10:37:16.707Z"
+}

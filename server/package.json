@@ -1,0 +1,23 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js",
+    "create-run": "node scripts/createRun.js",
+    "create-submitted-run": "node scripts/createSubmittedRun.js",
+    "check": "node scripts/check.js",
+    "package": "node scripts/package.js",
+    "verify": "node scripts/verify.js",
+    "plan-opening": "node scripts/planOpeningInventory.js",
+    "calibrate-traffic": "node scripts/calibrateTraffic.js",
+    "test": "node --test test/simulation.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,72 @@
+product_id,name,category,unit_cost_cents,unit_price_cents,perishable,shelf_life_days,popularity,case_pack
+D01,Spring Water 600ml,DRINKS,140,280,0,,10,24
+D02,Sparkling Mineral Water 1.25L,DRINKS,150,280,0,,3,12
+D03,Cola 375ml Can,DRINKS,150,300,0,,9,24
+D04,Cola No Sugar 1.25L,DRINKS,230,420,0,,4,12
+D05,Energy Drink 250ml,DRINKS,200,380,0,,7,24
+D06,Iced Coffee 500ml,DRINKS,270,450,1,21,7,12
+D07,Orange Juice 1L,DRINKS,340,550,1,14,4,6
+D08,Kombucha 330ml,DRINKS,280,495,1,30,3,12
+D09,Sports Drink 600ml,DRINKS,210,400,0,,4,12
+D10,Iced Lemon Tea 500ml,DRINKS,200,380,0,,3,12
+S01,Potato Chips Original 170g,SNACKS,280,480,0,,7,12
+S02,Milk Chocolate Bar 50g,SNACKS,150,280,0,,9,24
+S03,Dark Chocolate Block 180g,SNACKS,320,550,0,,3,12
+S04,Muesli Bars 6pk,SNACKS,270,450,0,,3,12
+S05,Salted Mixed Nuts 200g,SNACKS,450,750,0,,1.2,12
+S06,Gummy Lollies 200g,SNACKS,210,380,0,,4,12
+S07,Protein Bar 60g,SNACKS,250,450,0,,4,12
+S08,Spearmint Gum 14pc,SNACKS,150,280,0,,4,24
+S09,Corn Chips 175g,SNACKS,250,420,0,,2,12
+P01,Spaghetti 500g,PANTRY,140,220,0,,6,20
+P02,Tomato Pasta Sauce 500g,PANTRY,250,380,0,,5,12
+P03,Jasmine Rice 1kg,PANTRY,310,450,0,,4,10
+P04,Instant Noodles 5pk,PANTRY,270,420,0,,6,12
+P05,Tuna in Springwater 95g,PANTRY,155,240,0,,5,24
+P06,Baked Beans 420g,PANTRY,165,250,0,,3,12
+P07,Breakfast Cereal 500g,PANTRY,430,650,0,,3,10
+P08,Peanut Butter 375g,PANTRY,330,500,0,,1.2,12
+P09,Extra Virgin Olive Oil 500ml,PANTRY,760,1100,0,,0.25,6
+P10,Instant Coffee 100g,PANTRY,620,950,0,,0.6,6
+P11,Black Tea Bags 100pk,PANTRY,360,550,0,,0.8,12
+C01,Full Cream Milk 2L,DAIRY,270,360,1,9,9,6
+C02,Light Milk 1L,DAIRY,160,220,1,9,5,12
+C03,Barista Oat Milk 1L (UHT),DAIRY,250,380,0,,4,12
+C04,Greek Yoghurt 1kg,DAIRY,470,700,1,18,1.5,6
+C05,Yoghurt Cup 170g,DAIRY,150,250,1,18,5,12
+C06,Tasty Cheese Block 500g,DAIRY,590,850,1,45,3,6
+C07,Free Range Eggs 12pk,DAIRY,510,720,1,28,4,6
+C08,Salted Butter 250g,DAIRY,380,550,1,60,1.0,6
+C09,Sliced Leg Ham 100g,DAIRY,280,450,1,10,1.2,6
+F01,Banana (each),FRESH,40,80,1,4,8,20
+F02,Royal Gala Apple (each),FRESH,52,100,1,12,5,20
+F03,White Sandwich Bread 650g,FRESH,240,380,1,5,6,6
+F04,Wholemeal Wraps 8pk,FRESH,270,420,1,14,2,6
+F05,Butter Croissant (each),FRESH,120,250,1,2,6,6
+F06,Blueberry Muffin (each),FRESH,170,350,1,3,4,6
+F07,Baby Spinach 120g,FRESH,210,350,1,5,3,6
+F08,Cherry Tomatoes 250g,FRESH,240,400,1,7,3,6
+F09,Hass Avocado (each),FRESH,135,250,1,4,4,10
+R01,Ham & Cheese Sandwich,RTE,380,750,1,2,8,4
+R02,Chicken Caesar Wrap,RTE,430,850,1,2,7,4
+R03,Salmon Sushi Roll Pack 8pc,RTE,500,950,1,1,6,4
+R04,Garden Salad Bowl,RTE,450,900,1,3,4,4
+R05,Butter Chicken & Rice Meal,RTE,600,1050,1,6,4,4
+R06,Fresh Fruit Salad Cup,RTE,270,550,1,3,3,4
+R07,Egg & Lettuce Sandwich,RTE,350,700,1,2,3,4
+R08,Pesto Pasta Salad 300g,RTE,410,800,1,4,3,4
+H01,Toilet Paper 4pk,HOUSEHOLD,330,500,0,,4,10
+H02,Paper Towel 2pk,HOUSEHOLD,290,450,0,,2,10
+H03,Dishwashing Liquid 500ml,HOUSEHOLD,230,380,0,,3,12
+H04,Garbage Bags 20pk,HOUSEHOLD,340,550,0,,2,12
+H05,Laundry Liquid 1L,HOUSEHOLD,790,1200,0,,0.25,6
+H06,AA Batteries 4pk,HOUSEHOLD,560,950,0,,0.4,10
+H07,Aluminium Foil 10m,HOUSEHOLD,260,420,0,,0.35,12
+X01,Toothpaste 110g,PERSONAL,300,480,0,,3,12
+X02,Paracetamol 500mg 20pk,PERSONAL,240,450,0,,4,12
+X03,Hand Sanitiser 100ml,PERSONAL,240,450,0,,2,12
+X04,Pocket Tissues 6pk,PERSONAL,180,320,0,,3,12
+X05,Deodorant Spray 150ml,PERSONAL,400,650,0,,1.0,6
+X06,Compact Umbrella,PERSONAL,800,1500,0,,0.1,6
+X07,USB-C Charging Cable 1m,PERSONAL,950,1900,0,,0.15,6
+X08,Lip Balm 4.5g,PERSONAL,230,450,0,,2,12

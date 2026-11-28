@@ -1,0 +1,24 @@
+{
+  "name": "autonomous-supermarket",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autonomous IGA-style supermarket: 60-day simulation, Store Brain, commercial report and assurance (CSE3CWA/CSE5006 Assignment 4)",
+  "workspaces": ["server", "client"],
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "dev": "concurrently -n api,web -c green,blue \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run build && npm run start -w server",
+    "create-run": "npm run create-run -w server --",
+    "create-submitted-run": "npm run create-submitted-run -w server --",
+    "check": "npm run check -w server --",
+    "package": "npm run package -w server --",
+    "verify": "npm run verify -w server --",
+    "plan-opening": "npm run plan-opening -w server --",
+    "calibrate-traffic": "npm run calibrate-traffic -w server --",
+    "test": "npm run test -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
